@@ -7,7 +7,7 @@
     {% include scripts/mathjax.html %}
   </head>
 
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}{% if page.travel_map %} travel-map-page{% endif %}{% if page.publication_atlas %} publication-atlas-page{% endif %}">
+  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}{% if page.layout == 'about' %} about-page{% endif %}{% if page.travel_map %} travel-map-page{% endif %}{% if page.publication_atlas %} publication-atlas-page{% endif %}">
 
     <!-- Header -->
 
